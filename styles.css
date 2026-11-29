@@ -839,3 +839,18 @@ main {
 .payment-area .form-control:disabled {
     opacity: 0.6;
 }
+/* ----- TEMPORARY gray test buttons (delete before the site goes live) ----- */
+.temp-button {
+    background-color: #888888;
+    border-radius: 25px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 1.5rem;
+    padding: 0.2rem 1.5rem;
+    margin-top: 1rem;
+    margin-left: 0.5rem;
+}
+.temp-button:hover {
+    background-color: #6f6f6f;
+    color: #ffffff;
+}
