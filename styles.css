@@ -227,7 +227,7 @@ main {
 /* Story text on the right, in Arial */
 .about-text {
     font-family: Arial, sans-serif;
-    font-size: 2rem;
+    font-size: 1.5rem;
     text-align: left;
     padding-top: 8px;
     padding-bottom: 180px; /* leaves room for the rock couple below the text */
