@@ -615,7 +615,7 @@ main {
     right: 24px;
     width: calc(33.333% - 40px);   /* the empty right-hand third of the page */
     height: auto;
-
+}
 .checkout-text {
     font-family: Arial, sans-serif;
     font-size: 1.5rem;
