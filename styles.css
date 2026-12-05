@@ -492,6 +492,8 @@ main {
 
 .product-picture-button img {
     width: 100%;
+    aspect-ratio: 1 / 2;      /* box shape: width 1, height 2. Try 3 / 4 for squarer boxes */
+    object-fit: contain;      /* shows the whole picture, with empty space if the shape differs */
     transition: transform 0.15s;
 }
 
