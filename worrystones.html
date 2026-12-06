@@ -2,9 +2,8 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Worry Stones - MandS Rock</title>
-        <link rel="icon" type="image/x-icon" href="logo.gif"/> 
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
         <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
@@ -16,18 +15,18 @@
 
     <body class="d-flex flex-column min-vh-100">
 
-<!-- HEADER -->
+        <!-- HEADER -->
         <header>
             <div class="container-fluid">
                 <div class="row align-items-center text-center">
                     <div class="col-3">
                         <a href="index.html"><img src="logo.gif" alt="M&amp;S Rock logo (go to home page)" class="logo" /></a>
                     </div>
-                    <div class="col-5">
-                        <div class="site-name">M & S Rock</div>
+                    <div class="col-4 col-md-5">
+                        <div class="site-name">M &amp; S Rock</div>
                         <div class="tagline">Unique Products for Unique People</div>
                     </div>
-                    <div class="col-2 nav-text">
+                    <div class="col-3 col-md-2 nav-text login-link">
                         <a href="login.html">Log in/Sign Up</a>
                     </div>
                     <div class="col-2">
@@ -35,54 +34,124 @@
                     </div>
                 </div>
 
-                <nav class="d-flex justify-content-around nav-text pb-1">
-                    <a href="index.html" class="font-weight-bold">Home</a>
-                    <a href="aboutus.html">About Us</a>
-                    <a href="xAboutOurProducts.html">About Our Products</a>
-                    <a href="contact.html">Contact Us</a>
+                <nav class="navbar navbar-expand-md navbar-dark main-nav px-0 pt-0 pb-1">
+                    <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainMenu">
+                        <ul class="navbar-nav nav-text w-100 justify-content-around">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="AboutOurProducts.html">About Our Products</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
                 </nav>
             </div>
         </header>
 
         <!-- BODY -->
         <main class="flex-grow-1 text-center pt-3 pb-4">
-            <h1 class="product-title">Worry Stones</h1>
-            <p class="product-price">$6.00</p>
+            <!-- Title area: picture on the left, title and price in the middle -->
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <img src="worrystones.gif" alt="Rock girl comforting a worried rock guy sitting on a rock" class="img-fluid d-block mx-auto ml-md-0 ws-pic" />
+                    </div>
+                    <div class="col-md-6">
+                        <h1 class="product-title">Worry Stones</h1>
+                        <p class="product-price">$5.00</p>
+                    </div>
+                    <div class="col-md-3"></div>
+                </div>
+            </div>
 
             <div class="container-fluid mt-4">
-                <div class="row">
+                <div class="row align-items-center">
 
-                    <!-- Each picture is a button. Clicking it opens the enlarged view (the modal at the bottom of the page). -->
+                    <!-- Ten spots: two rows of 5 on computers (2 per row on phones) -->
+                    <!-- SPOT 1: to add worry stone ws001, do the two steps below -->
                     <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
                         <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
-                                data-id="ws001" data-name="Worry Stone ws001" data-price="6.00" data-image="ws001.gif">
+                                data-id="ws001" data-name="Worry Stone ws001" data-price="5.00" data-image="ws001.gif" hidden> <!-- STEP 2: delete the word hidden -->
                             <img src="ws001.gif" alt="Worry Stone ws001" />
                         </button>
                     </div>
+                    <!-- SPOT 2: to add worry stone ws002, do the two steps below -->
                     <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
                         <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
-                                data-id="ws002" data-name="Worry Stone ws002" data-price="6.00" data-image="ws002.gif">
+                                data-id="ws002" data-name="Worry Stone ws002" data-price="5.00" data-image="ws002.gif" hidden> <!-- STEP 2: delete the word hidden -->
                             <img src="ws002.gif" alt="Worry Stone ws002" />
                         </button>
                     </div>
+                    <!-- SPOT 3: to add worry stone ws003, do the two steps below -->
                     <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
                         <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
-                                data-id="ws003" data-name="Worry Stone ws003" data-price="6.00" data-image="ws003.gif">
+                                data-id="ws003" data-name="Worry Stone ws003" data-price="5.00" data-image="ws003.gif" hidden> <!-- STEP 2: delete the word hidden -->
                             <img src="ws003.gif" alt="Worry Stone ws003" />
                         </button>
                     </div>
+                    <!-- SPOT 4: to add worry stone ws004, do the two steps below -->
                     <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
                         <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
-                                data-id="ws004" data-name="Worry Stone ws004" data-price="6.00" data-image="ws004.gif">
+                                data-id="ws004" data-name="Worry Stone ws004" data-price="5.00" data-image="ws004.gif" hidden> <!-- STEP 2: delete the word hidden -->
                             <img src="ws004.gif" alt="Worry Stone ws004" />
                         </button>
                     </div>
+                    <!-- SPOT 5: to add worry stone ws005, do the two steps below -->
                     <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
                         <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
-                                data-id="ws005" data-name="Worry Stone ws005" data-price="6.00" data-image="ws005.gif">
+                                data-id="ws005" data-name="Worry Stone ws005" data-price="5.00" data-image="ws005.gif" hidden> <!-- STEP 2: delete the word hidden -->
                             <img src="ws005.gif" alt="Worry Stone ws005" />
                         </button>
                     </div>
+                    <div class="w-100 d-none d-md-block"></div>
+                    <!-- SPOT 6: to add worry stone ws006, do the two steps below -->
+                    <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
+                        <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
+                                data-id="ws006" data-name="Worry Stone ws006" data-price="5.00" data-image="ws006.gif" hidden> <!-- STEP 2: delete the word hidden -->
+                            <img src="ws006.gif" alt="Worry Stone ws006" />
+                        </button>
+                    </div>
+                    <!-- SPOT 7: to add worry stone ws007, do the two steps below -->
+                    <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
+                        <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
+                                data-id="ws007" data-name="Worry Stone ws007" data-price="5.00" data-image="ws007.gif" hidden> <!-- STEP 2: delete the word hidden -->
+                            <img src="ws007.gif" alt="Worry Stone ws007" />
+                        </button>
+                    </div>
+                    <!-- SPOT 8: to add worry stone ws008, do the two steps below -->
+                    <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
+                        <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
+                                data-id="ws008" data-name="Worry Stone ws008" data-price="5.00" data-image="ws008.gif" hidden> <!-- STEP 2: delete the word hidden -->
+                            <img src="ws008.gif" alt="Worry Stone ws008" />
+                        </button>
+                    </div>
+                    <!-- SPOT 9: to add worry stone ws009, do the two steps below -->
+                    <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
+                        <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
+                                data-id="ws009" data-name="Worry Stone ws009" data-price="5.00" data-image="ws009.gif" hidden> <!-- STEP 2: delete the word hidden -->
+                            <img src="ws009.gif" alt="Worry Stone ws009" />
+                        </button>
+                    </div>
+                    <!-- SPOT 10: to add worry stone ws010, do the two steps below -->
+                    <div class="col-6 col-md mb-3">
+                        <div class="coming-soon-box"><span>New Items Coming Soon</span></div> <!-- STEP 1: delete this whole line -->
+                        <button type="button" class="product-picture-button" data-toggle="modal" data-target="#productModal"
+                                data-id="ws010" data-name="Worry Stone ws010" data-price="5.00" data-image="ws010.gif" hidden> <!-- STEP 2: delete the word hidden -->
+                            <img src="ws010.gif" alt="Worry Stone ws010" />
+                        </button>
+                    </div>
+
                 </div>
             </div>
         </main>
@@ -160,12 +229,15 @@
                 button.disabled = true;
             }
 
-            // When the page opens, gray out anything already in the cart
-            document.querySelectorAll(".product-picture-button").forEach(function (button) {
-                if (inCart(button.dataset.id)) {
-                    grayOut(button);
-                }
-            });
+            // Gray out what is in the cart and un-gray what was removed from it.
+            // Runs when the page opens and again when the visitor comes back with the Back button.
+            function refreshPictures() {
+                document.querySelectorAll(".product-picture-button").forEach(function (button) {
+                    button.disabled = inCart(button.dataset.id);
+                });
+            }
+            refreshPictures();
+            window.addEventListener("pageshow", refreshPictures);
 
             // When a picture is clicked, show it enlarged
             $("#productModal").on("show.bs.modal", function (event) {
